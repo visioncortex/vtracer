@@ -2,6 +2,26 @@
 
 All notable changes to the VTracer desktop app will be documented in this file.
 
+## 1.0.0 - Build 285 - 2026-11-30
+
+### Added
+
+* VTracer 2 Ultra resolution, a finer model for detailed illustrations. Needs engine 2.1 or later and a compatible GPU, runs 2x slower than Fine.
+* VTracer 2 Line Art mode: traces black-and-white drawings into strokes of varying width, also known as "centerline trace" or "skeletal trace". Needs engine 2.1 or later.
+* VTracer 2 Color Fitting: trace to at most a number of colors, or to a fixed palette, as in VTracer 1. Needs engine 2.1 or later.
+
+### Changed
+
+* VTracer 1 color fitting algorithm.
+
+### Fixed
+
+* (Linux) Updates install on Fedora: the .rpm is now signed.
+
+### Added (Gen AI)
+
+* A Runtime tab to install and switch between stable-diffusion.cpp builds.
+
 ## 1.0.0-alpha.4 - Build 273 - 2026-11-21
 
 ### Added
