@@ -8,11 +8,11 @@
   </p>
 
   <h3>
-    <a href="https://github.com/visioncortex/vtracer/releases/download/1.0.0-alpha.4/VTracer_1.0.0-alpha.4_x64-setup.exe">Windows App</a>
+    <a href="https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_x64-setup.exe">Windows App</a>
     <span> | </span>
-    <a href="https://github.com/visioncortex/vtracer/releases/download/1.0.0-alpha.4/VTracer_1.0.0-alpha.4_universal.dmg">macOS App</a>
+    <a href="https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_universal.dmg">macOS App</a>
     <span> | </span>
-    <a href="https://github.com/visioncortex/vtracer/releases/download/1.0.0-alpha.4/VTracer_1.0.0-alpha.4_x64.AppImage">Linux App</a>
+    <a href="https://github.com/visioncortex/vtracer/releases/tag/1.0.0">Linux App</a>
   </h3>
 
   <p>
@@ -35,9 +35,9 @@ VTracer is originally designed for processing high resolution scans of historic 
 
 Technical descriptions of the [tracing algorithm](https://www.visioncortex.org/vtracer-docs) and [clustering algorithm](https://www.visioncortex.org/impression-docs).
 
-## [Desktop App](https://vtracer.visioncortex.org/)
+## [Desktop App](https://vtracer.app/)
 
-[![screenshot](docs/images/desktop-app.png)](https://vtracer.visioncortex.org/)
+[![screenshot](docs/images/desktop-app.png)](https://vtracer.app/)
 
 VTracer App powered by the 1.0 tracing engine:
 

@@ -2,7 +2,7 @@
 
 All notable changes to the VTracer desktop app will be documented in this file.
 
-## 1.0.0 - Build 285 - 2026-11-30
+## 1.0.0 - Build 286 - 2026-11-30
 
 ### Added
 

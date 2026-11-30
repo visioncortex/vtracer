@@ -6,7 +6,6 @@ All notable changes to the VTracer 2 engine will be documented in this file.
 
 * Line Art model. Traces black-and-white drawings into centerline strokes, also known as "centerline trace" or "skeletal trace". Strokes have a constant width in SVG and a varying width in XSVG.
     - Line Art traces solid areas as filled shapes, and keeps them in their own layer in XSVG.
-    - Line Art works at the drawing's own resolution, up to 16 megapixels. Large drawings are processed in tiles, so memory use stays bounded on any GPU.
 * Ultra resolution, a finer model for detailed illustrations. Needs a compatible GPU, runs 2x slower than Fine.
 * Color Fitting. Trace to at most a number of colors, or to a fixed palette.
 * Upgrade XSVG to 0.3.1 with variable-width strokes.
