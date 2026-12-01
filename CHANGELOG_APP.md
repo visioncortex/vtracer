@@ -2,6 +2,12 @@
 
 All notable changes to the VTracer desktop app will be documented in this file.
 
+## 1.0.0 - Build 290 - 2026-12-01
+
+### Changed
+
+* VTracer 2 Line Art: moving the threshold previews the binarized image on the canvas.
+
 ## 1.0.0 - Build 286 - 2026-11-30
 
 ### Added
