@@ -1,23 +1,11 @@
 {
-  "version": "1.0.0-app.286",
-  "notes": "VTracer 1.0.0 - Build 286 (5e7e0cea)",
-  "pub_date": "2026-11-30T00:46:53.046Z",
+  "version": "1.0.0-app.290",
+  "notes": "VTracer 1.0.0 - Build 290 (1cff5aa1)",
+  "pub_date": "2026-12-01T00:25:57.172Z",
   "platforms": {
     "macos-universal": {
       "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTWNTaUJMTHpPdVRyQUdlUXBXYzhpeVRLQlZUR1hWWEJTQUVvOVhzcjJrRFhhVTRQTDEvOStjUmhyTjhLblB1VzhxNEhXdUhud0NjcEc5V1BKeUtmMHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk4NTY0CWZpbGU6VlRyYWNlci5hcHAudGFyLmd6Cml3QmdCUi8wVDBMenhWM2tYNEV0NkhIbU1BYTBOcS9NOFBhVStmT2dOUXBKYXl0dUdzZUo0clFYRDZ1WG0wZ1hBbFovN0pFcHVwdHZlTE15Sk9oN0F3PT0K"
-    },
-    "windows-x86_64": {
-      "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVNuRWMrNzROU1FMVzAveUVSTWNMUjFLaFJ3aHByZjBZeG1Wb3lPRzhvN0J1RGpxdlp5Mng2bWN5Q0MzRTZ3a1FUTFl3Sms1dUdwdWduZS83cFhrc2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk5NTc5CWZpbGU6VlRyYWNlcl8xLjAuMC1hcHAuMjg2X3g2NC1zZXR1cC5leGUKL2dIL1ZObXM5SUl4TXdkMm9jaFh4NXd5SCtmUjN5SkNFS2FPSVpYUVhkYUtzNVIxKzJtVjdDL0VxRWNDMWRYQU9qOTRGVVlKem8xbDZqTTFaTHFtQWc9PQo="
-    },
-    "linux-x86_64-deb": {
-      "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_amd64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVFCa3luS1RXTjRzejVMT3ZCNXpGMFpQby9RNUU0R3c5RnZVR2svYWFoZ0dGRlRmbERPMG5MelNjMW1rUFlvVi9yZXlhN2lUMlRCOE1rMDQ5SWtCaWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk5NTk4CWZpbGU6dnRyYWNlcl8xLjAuMC1hcHAuMjg2X2FtZDY0LmRlYgpMRFVaQ2xDWHpkb3p4dG5rMklQMklCWHVETVRBOXlXSlNGdk9BOG1jSUltVVVnRWZqaFRYN1pWSTkyckpkZEN4L1Q3bHltbjN1ek15RHFHMVdFMFJEZz09Cg=="
-    },
-    "linux-x86_64-rpm": {
-      "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_x86_64.rpm",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTWFGV21WQWNiaEFNck5iTHViM2YveHNobllZTllMNW1VTjRyVUhFeFJJNVFmLzdTS1ZYVEtaUzFUQU5DakFKWVpjcmVKMDI4Um5uUjViUUJyaDA1ZmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk5NTk5CWZpbGU6VlRyYWNlcl8xLjAuMF94ODZfNjQucnBtCnJjMDAwYVBmQS9TME9ZRTFEckJ0ejBPK21NZDVhOXc2ZnFrZFY2ajB1SCtFb0Q5N2FjR1pnQjdDRjV5eWJUU2FaaVlXTmMwSFlFcFVzazF5ZkwwVEJRPT0K"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVJOQXZmNHFTaWJNOXNEMmVUamxwbHVDbGluR0RsajFvVzlqV3ZKR09mRVR1WUN2NzdHOVZCSUlRZEgzNEdkR2tJalBqb2U4NmVlSkMyL1QvUXR6NmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDgzODUwCWZpbGU6VlRyYWNlci5hcHAudGFyLmd6CmJTSy9VQVd3MmtrWTBPRlhBMy8vYnVZZFVuRHJEWE5YN0NwSUNLM0ttdkRIdnZ6RWJxZ1VkTkFnSWFGbEJoVDJ4dEx4b3NZUGprRFZVV1dTdk5xUURBPT0K"
     }
   }
 }
