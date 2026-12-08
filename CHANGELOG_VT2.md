@@ -2,6 +2,13 @@
 
 All notable changes to the VTracer 2 engine will be documented in this file.
 
+## 2.1.1 - 2026-12-08
+
+* Line Art model curve fitter improvements with path precision.
+* Line Art model now support retracing SVGs.
+* Graphic model performance improvements on images output by diffusion models.
+* Graphic model improvements on background removal.
+
 ## 2.1.0 - 2026-11-30
 
 * Line Art model. Traces black-and-white drawings into centerline strokes, also known as "centerline trace" or "skeletal trace". Strokes have a constant width in SVG and a varying width in XSVG.
