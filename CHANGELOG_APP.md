@@ -2,6 +2,22 @@
 
 All notable changes to the VTracer desktop app will be documented in this file.
 
+## 1.0.0 - Build 307 - 2026-12-08
+
+### Added
+
+* VTracer 2 Line Art traces SVG and XSVG files: open or drop one, and pick its ink with Ink Color and Ink Tolerance. Needs engine 2.1.1 or later.
+* VTracer 2 Line Art: Path Precision. Needs engine 2.1.1 or later.
+
+### Changed
+
+* The Account page lists only active activations by default; "Show inactive" lists the rest. Any active device's seat can be released.
+* The sketch mode Reimagine is now called Redraw.
+
+### Fixed (Gen AI)
+
+* An OpenAI Codex round from the original image no longer describes it to Codex as a pencil sketch.
+
 ## 1.0.0 - Build 290 - 2026-12-01
 
 ### Changed
