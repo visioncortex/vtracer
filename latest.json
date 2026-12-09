@@ -1,7 +1,7 @@
 {
   "version": "1.0.0-app.307",
   "notes": "VTracer 1.0.0 - Build 307 (f815f555)",
-  "pub_date": "2026-12-09T00:16:31.887Z",
+  "pub_date": "2026-12-09T00:16:59.879Z",
   "platforms": {
     "macos-universal": {
       "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_universal.app.tar.gz",
@@ -10,6 +10,14 @@
     "windows-x86_64": {
       "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_x64-setup.exe",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVhteDZUWlhDUEZjUU11VmNCYUJkOVUvVzE4OU81Qjg4cU5TelRsZCtwc3B6M0ZkTDhjWDIrWkZpT0NBWDl4bklCRmFUcnI4cGZpODErcW5zWEc4a2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzc1MzgxCWZpbGU6VlRyYWNlcl8xLjAuMC1hcHAuMzA3X3g2NC1zZXR1cC5leGUKU2F4Z2RFTzduaUg5b041SkdMak5tcnpuTW9CS0psMXdUZnB4czByVVBHV3FwVTFzMWFjQzZWVjZSUFZ2VldQYTFVZ2p1dTZlRnFpbnM3V0xOT1lPREE9PQo="
+    },
+    "linux-x86_64-deb": {
+      "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVFMSGtkQVQ1Y3QyTWZnU2pCWlBzSk0vTGg3a3QyOHpvLyttUzIxdW1yOFRrZzN1S3JRalNHeVBkcmcyMjlKU0drMUhSRWpkdmU3djMwOTZwZ3hrTlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzc1NDA0CWZpbGU6dnRyYWNlcl8xLjAuMC1hcHAuMzA3X2FtZDY0LmRlYgpsSVJ4OFpyR2kwTUpnUXBlUWZUVFhod2RFUVBoVkxTbm5CQzdySVk3TlFlOXMvU1FBNGF2Vm5IaUFNdUVlOG9EL3hQcllKZDg1cW1aQUkxR3NxeTZCUT09Cg=="
+    },
+    "linux-x86_64-rpm": {
+      "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_x86_64.rpm",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTWJBcWVuTzVXRnczQ1c4MDc5UytQWnlHUDh5RGNpc2lyVU5zamdUZGwwTWxXekpUL3RaTUZIU1VoTENIajhaS2J6OXNOdVphbWx6ZUZVZG1WZlVJZ3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzc1NDA1CWZpbGU6VlRyYWNlcl8xLjAuMF94ODZfNjQucnBtCmNTRERic1oyMW1UZ3BZelQ5bjdPTC9SMkRoalFhS1l2OTNyUTY3Z01zaHR0b2RRZzhzWS92R3psbGZSQVZvaUlqbGJ0OWdCSEZpWmZtOGxnVEwyekJnPT0K"
     }
   }
 }
