@@ -2,6 +2,16 @@
 
 All notable changes to the VTracer desktop app will be documented in this file.
 
+## 1.0.0 - Build 314 - 2026-12-10
+
+### Added (Gen AI)
+
+* Added FLUX.2 klein 9B (distilled, Q8) to the model catalog. Non-commercial use only.
+
+### Changed (Gen AI)
+
+* Hovering a greyed Generate button says why it's disabled in tooltip.
+
 ## 1.0.0 - Build 307 - 2026-12-08
 
 ### Added
