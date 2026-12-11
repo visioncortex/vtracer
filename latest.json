@@ -1,7 +1,7 @@
 {
   "version": "1.0.0-app.315",
   "notes": "VTracer 1.0.0 - Build 315 (c77805ea)",
-  "pub_date": "2026-12-10T23:53:53.801Z",
+  "pub_date": "2026-12-11T00:48:49.663Z",
   "platforms": {
     "macos-universal": {
       "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_universal.app.tar.gz",
@@ -10,6 +10,14 @@
     "windows-x86_64": {
       "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_x64-setup.exe",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVVsTENOcHVHc1BGT01LNkE0TllTSkp1aTcxWFhmRVlXOGpLdnRrZVltaU43R2djRFY1MUs0bi84UFhTVEE2Zm0rWndTTEZvOGVYRXpRUUtSdU9oZndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQ2ODIyCWZpbGU6VlRyYWNlcl8xLjAuMC1hcHAuMzE1X3g2NC1zZXR1cC5leGUKT2Y0TWpBTVJqYjdma0gyODNnaUJOcFcrUTJZOUFpMlE4aW5MSmRYcTdyMVhTcXd4VmxaTFVJSEt5QTJ3SUV5V2VRQXZCMHZKdVN5bUttNXVvWVFmQ2c9PQo="
+    },
+    "linux-x86_64-deb": {
+      "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTWRjOEIwaHJVRFV6SDNTMWJ6OEpsTUJvWVNTS0RqalpLc1ZqTFZ2N2lxeU5PMVgrYVB3Z2o0NCszdnE0aEQwWEFQbnpISGNTYkhCWmxMN3RZZjBHS3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUwMTA2CWZpbGU6dnRyYWNlcl8xLjAuMC1hcHAuMzE1X2FtZDY0LmRlYgpLQlU4QStUdWFLSDE4eXZnZXhxaXdpZzU4d3k4WGEzZXh6QlJ0d2VrTG1qK1FleS9scFpSeW1KeXNYNWhXaktucEtYb2F2T1dwY3ByaU1qV0krTzZEUT09Cg=="
+    },
+    "linux-x86_64-rpm": {
+      "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_x86_64.rpm",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVEvcUM4cnpyVk5LS25yWDhTSFd2bnhLeHloL3cwUWdSTXRsUjdTT043YzJ6VFhCeHAyYmZXRDJEMjJ3VXI4WDUzVUVvRnJMV3hFeW1DcG1mVkFybUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUwMTA4CWZpbGU6VlRyYWNlcl8xLjAuMF94ODZfNjQucnBtClJFTlVWQ1NNVnh3ZUFWMitHNGNlSzRnWFRHR09RNjlwTDZaajdldWJLdVlDUnQ3NFdBTlk4eXVFeW1DS0RnMitSOFQ0bWpwSXh3NG1zMjNOSDJYMkJRPT0K"
     }
   }
 }
