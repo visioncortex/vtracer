@@ -2,6 +2,10 @@
 
 All notable changes to the VTracer 2 engine will be documented in this file.
 
+## 2.1.2 - 2026-12-15
+
+* Handle transparent PNGs.
+
 ## 2.1.1 - 2026-12-08
 
 * Line Art model curve fitter improvements with path precision.
