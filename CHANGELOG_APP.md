@@ -2,6 +2,22 @@
 
 All notable changes to the VTracer desktop app will be documented in this file.
 
+## 1.0.0 - Build 319 - 2026-12-23
+
+### Added
+
+* Open in Stylus: sends the traced artwork to the Stylus desktop app as a new project.
+* Right-click a shape on the canvas to copy it as SVG.
+
+### Added (Gen AI)
+
+* Right-click a finished round on the canvas to use it as a reference image.
+* Right-click the sketch preview to copy the image.
+
+### Changed (Gen AI)
+
+* FLUX.2 klein 9B now uses a Q8 text encoder, and needs about 19-20 GB of memory. Updating an installed copy downloads only the files that changed.
+
 ## 1.0.0 - Build 314 - 2026-12-10
 
 ### Added (Gen AI)
