@@ -1,7 +1,7 @@
 {
   "version": "1.0.0-app.320",
   "notes": "VTracer 1.0.0 - Build 320 (34054fc8)",
-  "pub_date": "2026-12-23T12:20:40.433Z",
+  "pub_date": "2026-12-23T12:21:33.389Z",
   "platforms": {
     "macos-universal": {
       "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_universal.app.tar.gz",
@@ -14,6 +14,10 @@
     "linux-x86_64-rpm": {
       "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_x86_64.rpm",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVdjeHFCRkJ0cEZNNTBWbnlzdGFJcXFnd1VzeUl2cFRHazZYUHJkd20vUGg3ZnVUczZyaWl1T0prSXZBZXlFUi9FL0JvNHQ2L0JYYlhmdFh0SUtJRWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI4NDIzCWZpbGU6VlRyYWNlcl8xLjAuMF94ODZfNjQucnBtClcxTUM1ZTk0OUYza3JYNEh2b2NOWHJMWDZ4dyszenlEai9aeEpGS0U3R3dFcldDMEE0Yk4wSm5VUis0MDNxd2EwZmk5andHaFlYU1dER1dWMmFsZUJ3PT0K"
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVhtcjVHUmRBbkFXNkdVKzFHVjVGbTlyNTdJL1JFMXlyeVVTSzRlWE1qb0Q0VjJUcHFLQ2VvTnl2S3UxSDJQKzdiaFMycktOY3pKZmxhOFpndDFhamdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI4NDgxCWZpbGU6VlRyYWNlcl8xLjAuMC1hcHAuMzIwX3g2NC1zZXR1cC5leGUKZU14NmxHSEdCOXIrejlwdGU4cHBQVHUzODRmZkVlWlRqa1kwd1ZRZzRwazdZdEc0bm14TlVvYkJRMUYveHZsTjJtUnhsOWFPTzUxajRsZFozVEpBQ3c9PQo="
     }
   }
 }
