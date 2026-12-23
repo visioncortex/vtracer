@@ -13,6 +13,8 @@
     <a href="https://github.com/visioncortex/vtracer/releases/download/1.0.0/VTracer_1.0.0_universal.dmg">macOS App</a>
     <span> | </span>
     <a href="https://github.com/visioncortex/vtracer/releases/tag/1.0.0">Linux App</a>
+    <span> | </span>
+    <a href="https://www.visioncortex.org/vtracer/">Web Demo</a>
   </h3>
 
   <p>
