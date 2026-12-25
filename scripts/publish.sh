@@ -93,8 +93,10 @@ else
   cargo publish -p vtracer-cli
 fi
 # vtracer-bench depends only on registry crates (not vtracer), so order is free.
-if crate_published vtracer-bench "$VERSION"; then
-  skip "crates.io vtracer-bench $VERSION already published"
+# It has its own version, bumped only when it changes.
+BENCH_VERSION=$(grep -m1 '^version = ' crates/vtracer-bench/Cargo.toml | sed -E 's/.*"([^"]+)".*/\1/')
+if crate_published vtracer-bench "$BENCH_VERSION"; then
+  skip "crates.io vtracer-bench $BENCH_VERSION already published"
 else
   say "crates.io: publishing vtracer-bench"
   cargo publish -p vtracer-bench
