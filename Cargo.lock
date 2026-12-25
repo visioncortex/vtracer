@@ -938,7 +938,7 @@ dependencies = [
 
 [[package]]
 name = "vtracer"
-version = "1.0.0"
+version = "1.1.0"
 dependencies = [
  "flo_curves 0.8.0",
  "image",
@@ -957,7 +957,7 @@ dependencies = [
 
 [[package]]
 name = "vtracer-cli"
-version = "1.0.0"
+version = "1.1.0"
 dependencies = [
  "clap",
  "image",
