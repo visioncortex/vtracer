@@ -10,7 +10,7 @@ A web app to convert raster images into vector graphics.
 
 0. `sudo apt install git build-essential`
 1. https://www.rust-lang.org/tools/install
-2. https://rustwasm.github.io/wasm-pack/installer/
+2. https://drager.github.io/wasm-pack/
 3. https://github.com/nvm-sh/nvm
 ```
 nvm install --lts

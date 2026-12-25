@@ -81,7 +81,7 @@ simplification tolerance in px, try 1–2.5), `pathPrecision`, `palette` (list o
 
 ## Build from source
 
-Requires the Rust toolchain and [`wasm-pack`](https://rustwasm.github.io/wasm-pack/):
+Requires the Rust toolchain and [`wasm-pack`](https://drager.github.io/wasm-pack/):
 
 ```sh
 npm run build   # wasm-pack build --target nodejs --out-dir pkg

@@ -2,6 +2,18 @@
 
 All notable changes to the VTracer desktop app will be documented in this file.
 
+## 1.1.0 - Build 324 - 2026-12-25
+
+### Added
+
+* VTracer 1 Line Art mode: traces a black-and-white drawing into centerline strokes of constant width. Needs B/W clustering.
+* New line art samples: Line Art in VTracer 1, and Bird Ink in VTracer 2 (needs engine 2.1 or later).
+* Help > Knowledge base opens the VTracer guides at vtracer.app/kb.
+
+### Fixed (Gen AI)
+
+* On Apple silicon, the local model runtime installs on macOS 15 again. It wrongly asked for macOS 26.
+
 ## 1.0.0 - Build 319 - 2026-12-23
 
 ### Added
