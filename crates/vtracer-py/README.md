@@ -73,7 +73,7 @@ properties, plus the presets `Config.bw()`, `Config.poster()`, `Config.photo()`:
 |---|---|---|
 | `clustering` | `"color-cluster"` | `"color-cluster"`, `"bw"`, or `"watershed"` |
 | `hierarchical` | `"stacked"` | `"stacked"` or `"cutout"` (mosaic) |
-| `mode` | `"spline"` | `"pixel"`, `"polygon"`, `"spline"` |
+| `mode` | `"spline"` | `"pixel"`, `"polygon"`, `"spline"`, `"lineart"` |
 | `filter_speckle` | `4` | discard patches smaller than X px |
 | `color_precision` | `6` | significant bits per channel |
 | `layer_difference` | `16` | color diff between gradient layers |

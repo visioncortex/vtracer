@@ -70,7 +70,8 @@ const svg2 = vtracer.convertPixels(rgba, width, height, { clustering: 'bw' });
 
 `preset` (`"bw" | "poster" | "photo"`, applied first), `clustering`
 (`"color-cluster" | "bw" | "watershed"`), `hierarchical` (`"stacked" | "cutout"`
-for the seam-free mosaic), `mode` (`"pixel" | "polygon" | "spline"`),
+for the seam-free mosaic), `mode` (`"pixel" | "polygon" | "spline" |
+"lineart"`),
 `filterSpeckle`, `colorPrecision`, `layerDifference`, `cornerThreshold`,
 `lengthThreshold`, `maxIterations`, `spliceThreshold`, `simplify` (curve
 simplification tolerance in px, try 1–2.5), `pathPrecision`, `palette` (list of

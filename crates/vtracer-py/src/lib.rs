@@ -57,6 +57,7 @@ fn mode_str(m: FitMode) -> &'static str {
         FitMode::Pixel => "pixel",
         FitMode::Polygon => "polygon",
         FitMode::Spline => "spline",
+        FitMode::LineArt => "lineart",
     }
 }
 

@@ -63,11 +63,14 @@ impl MultiPath {
     }
 }
 
-/// A filled shape in the output document.
+/// A shape in the output document: a filled outline, or a stroked centreline.
 #[derive(Debug, Clone)]
 pub struct Shape {
     pub paint: Paint,
     pub path: MultiPath,
+    /// `None` fills the path with `paint`. `Some(width)` instead strokes it at
+    /// that width (px), with round caps and joins and no fill.
+    pub stroke: Option<f64>,
 }
 
 /// The output document IR: what the optimizer passes and the writer consume.

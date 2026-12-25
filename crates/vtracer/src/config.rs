@@ -7,10 +7,13 @@ use visioncortex::Color;
 use crate::colorfit::{AutoQuantize, ColorFitter, FixedPalette, Identity, MergeAdjacent};
 use crate::compose::Compositing;
 use crate::error::Error;
-use crate::fitter::{CurveFitter, FitParams, PixelFitter, PolygonFitter, SplineFitter};
+use crate::fitter::{
+    CurveFitter, FitParams, LineArtFitter, PixelFitter, PolygonFitter, SplineFitter,
+};
 use crate::frontend::{
     BinaryFrontend, ColorClusterFrontend, Frontend, Threshold, WatershedFrontend,
 };
+use crate::lineart;
 use crate::mosaic::{
     PixelSegmentFitter, PolygonSegmentFitter, SegmentFitter, SplineSegmentFitter,
 };
@@ -52,6 +55,10 @@ pub enum FitMode {
     Polygon,
     /// Corner detection plus least-squares cubic Béziers — smooth curves.
     Spline,
+    /// Centreline strokes for black-and-white drawings: a line becomes one
+    /// stroke with a width instead of a filled outline. Needs
+    /// [`Clustering::Binary`], and ignores [`Hierarchical`].
+    LineArt,
 }
 
 /// A starting point for [`Config`], tuned for a common kind of input. See
@@ -112,6 +119,9 @@ pub struct Config {
     /// re-fit smooth runs of fitted cubics with the fewest curves that stay
     /// within this distance, keeping corners in place. `None` = off. Only
     /// affects spline mode; pixel/polygon polylines pass through untouched.
+    ///
+    /// In [`FitMode::LineArt`] this is the tolerance the strokes are fitted
+    /// with: `None` = 0.5, and `0` writes unfitted polylines.
     pub simplify: Option<f64>,
     /// Coordinate precision (decimal places) for output.
     pub path_precision: Option<u32>,
@@ -249,6 +259,7 @@ impl Config {
             FitMode::Pixel => Box::new(PixelFitter),
             FitMode::Polygon => Box::new(PolygonFitter),
             FitMode::Spline => Box::new(SplineFitter::new(self.fit_params())),
+            FitMode::LineArt => unreachable!("line art has its own compositing"),
         }
     }
 
@@ -263,11 +274,23 @@ impl Config {
                 splice_threshold: deg2rad(self.splice_threshold),
                 ..SplineSegmentFitter::default()
             }),
+            FitMode::LineArt => unreachable!("line art has its own compositing"),
+        }
+    }
+
+    fn line_art_fitter(&self) -> LineArtFitter {
+        LineArtFitter {
+            params: lineart::Params {
+                simplify: self.simplify.or(lineart::Params::default().simplify),
+                corner_threshold: self.corner_threshold,
+            },
         }
     }
 
     fn curve_passes(&self) -> Vec<Box<dyn CurvePass>> {
         match self.simplify {
+            // Strokes are already fitted to the tolerance.
+            _ if self.mode == FitMode::LineArt => Vec::new(),
             Some(tolerance) if tolerance > 0.0 => vec![Box::new(SimplifyCurves {
                 tolerance,
                 corner_threshold: deg2rad(self.corner_threshold),
@@ -327,9 +350,15 @@ impl Config {
         }
     }
 
-    /// Assemble a concrete pipeline from this configuration.
+    /// Assemble a concrete pipeline from this configuration. Fails with
+    /// [`Error::Unsupported`] for [`FitMode::LineArt`] without
+    /// [`Clustering::Binary`].
     pub fn build(&self) -> Result<Pipeline, Error> {
+        if self.mode == FitMode::LineArt && self.clustering != Clustering::Binary {
+            return Err(Error::Unsupported("line art mode needs `bw` clustering".into()));
+        }
         let compositing = match self.hierarchical {
+            _ if self.mode == FitMode::LineArt => Compositing::Union(self.line_art_fitter()),
             Hierarchical::Stacked => Compositing::Stacked(self.fitter()),
             Hierarchical::Cutout => Compositing::Mosaic {
                 fitter: self.segment_fitter(),
@@ -397,6 +426,7 @@ impl FromStr for FitMode {
             "pixel" | "none" => Ok(Self::Pixel),
             "polygon" => Ok(Self::Polygon),
             "spline" => Ok(Self::Spline),
+            "lineart" | "line-art" => Ok(Self::LineArt),
             _ => Err(format!("unknown fit mode {s}")),
         }
     }

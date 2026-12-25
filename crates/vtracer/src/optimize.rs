@@ -169,6 +169,7 @@ mod tests {
             path: MultiPath {
                 subpaths: vec![SubPath { commands }],
             },
+            stroke: None,
         });
         doc
     }

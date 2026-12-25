@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## Unreleased
+
+### Added
+
+* Line art mode (`--mode lineart`, `FitMode::LineArt`, `mode: "lineart"` in Python and Node): traces a black-and-white drawing into centreline strokes, each with one width, instead of filled outlines. Needs `bw` clustering, so the threshold, adaptive and speckle settings all apply; `stacked` / `cutout` does not. `simplify` is the fitting tolerance here and defaults to 0.5. Solid areas become strokes too, so `spline` still suits drawings with filled shapes better.
+
 ## 1.0.0 - 2026-11-30
 
 ### Changed

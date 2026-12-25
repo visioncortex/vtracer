@@ -74,6 +74,9 @@ cargo install vtracer-cli
 # scanned/photographed line art with uneven lighting
 ./vtracer scan.jpg output.svg --clustering bw --adaptive
 
+# line drawing to centreline strokes instead of outlines
+./vtracer drawing.jpg output.svg --clustering bw --mode lineart
+
 # seam-free mosaic (gapless tessellation)
 ./vtracer input.jpg output.svg --hierarchical cutout
 
@@ -99,7 +102,7 @@ Options:
       --preset <PRESET>                      Start from a preset: bw, poster, photo
       --clustering <CLUSTERING>              Region forming: `color-cluster` (default), `bw`, `watershed`
       --hierarchical <HIERARCHICAL>          Clustering: `stacked` (default) or `cutout` (seam-free mosaic)
-  -m, --mode <MODE>                          Curve-fitting mode: `pixel`, `polygon`, `spline`
+  -m, --mode <MODE>                          Curve-fitting mode: `pixel`, `polygon`, `spline`, `lineart`
   -f, --filter-speckle <FILTER_SPECKLE>      Discard patches smaller than X px in size (0..=128)
   -p, --color-precision <COLOR_PRECISION>    Significant bits per RGB channel (1..=8)
   -g, --gradient-step <GRADIENT_STEP>        Color difference between gradient layers (0..=255)

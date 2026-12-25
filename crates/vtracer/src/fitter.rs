@@ -17,6 +17,7 @@ use visioncortex::{
 };
 
 use crate::ir::{PathCmd, RegionMask, SubPath};
+use crate::lineart;
 
 /// Fitted geometry for one contour — the common currency between the curve
 /// fitters, the [`CurvePass`](crate::simplify::CurvePass) stage, and
@@ -37,6 +38,25 @@ impl FittedGeom {
             FittedGeom::Polyline(points) => polyline_subpath(&points),
             FittedGeom::Beziers(chain) => beziers_subpath(&chain),
         }
+    }
+
+    /// Convert one open chain into a `MoveTo …` subpath with no `Close`.
+    pub fn into_open_subpath(self) -> SubPath {
+        let mut sub = SubPath::new();
+        match self {
+            FittedGeom::Polyline(points) => {
+                for (i, p) in points.into_iter().enumerate() {
+                    sub.commands.push(if i == 0 { PathCmd::MoveTo(p) } else { PathCmd::LineTo(p) });
+                }
+            }
+            FittedGeom::Beziers(chain) => {
+                if let Some(first) = chain.first() {
+                    sub.commands.push(PathCmd::MoveTo(first[0]));
+                }
+                sub.commands.extend(chain.iter().map(|c| PathCmd::CubicTo(c[1], c[2], c[3])));
+            }
+        }
+        sub
     }
 }
 
@@ -106,6 +126,18 @@ impl SplineFitter {
 impl CurveFitter for SplineFitter {
     fn fit_region(&self, mask: &RegionMask) -> Vec<FittedGeom> {
         trace_region(mask, PathSimplifyMode::Spline, self.params)
+    }
+}
+
+// Not a `CurveFitter`: it needs the whole ink mask, and each stroke has a width.
+#[doc(hidden)]
+pub struct LineArtFitter {
+    pub(crate) params: lineart::Params,
+}
+
+impl LineArtFitter {
+    pub(crate) fn fit_ink(&self, w: usize, h: usize, ink: &[bool]) -> Vec<lineart::Path> {
+        lineart::trace(w, h, ink, &self.params)
     }
 }
 

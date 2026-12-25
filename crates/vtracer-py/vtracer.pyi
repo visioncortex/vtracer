@@ -10,7 +10,7 @@ class Config:
         self,
         clustering: str = "color-cluster",  # "color-cluster" | "bw" | "watershed"
         hierarchical: str = "stacked",      # "stacked" | "cutout" (mosaic)
-        mode: str = "spline",               # "pixel" | "polygon" | "spline"
+        mode: str = "spline",               # "pixel" | "polygon" | "spline" | "lineart"
         filter_speckle: int = 4,
         color_precision: int = 6,
         layer_difference: int = 16,

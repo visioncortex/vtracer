@@ -43,7 +43,7 @@ struct Args {
     #[arg(long)]
     hierarchical: Option<Hierarchical>,
 
-    /// Curve-fitting mode: pixel, polygon, spline.
+    /// Curve-fitting mode: pixel, polygon, spline, lineart.
     #[arg(short, long)]
     mode: Option<FitMode>,
 

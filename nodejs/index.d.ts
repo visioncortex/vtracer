@@ -5,7 +5,7 @@ export interface Options {
   /** Region forming: hierarchical color clustering (default), binary threshold, or watershed. */
   clustering?: 'color-cluster' | 'bw' | 'watershed';
   hierarchical?: 'stacked' | 'cutout';
-  mode?: 'pixel' | 'polygon' | 'spline';
+  mode?: 'pixel' | 'polygon' | 'spline' | 'lineart';
   filterSpeckle?: number;
   colorPrecision?: number;
   layerDifference?: number;

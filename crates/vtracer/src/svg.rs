@@ -8,7 +8,8 @@
 //!   continuations;
 //! * compact number formatting (trimmed zeros, leading-dot decimals, no
 //!   separator before a negative);
-//! * optional `<g fill>` grouping of consecutive same-fill shapes.
+//! * optional `<g fill>` grouping of consecutive same-fill shapes. Strokes are
+//!   always grouped, since their shared attributes are long.
 //!
 //! Coordinates are assumed to already be in absolute document space (the
 //! [`crate::optimize::QuantizePass`] bakes in any offset), so no per-path
@@ -56,57 +57,52 @@ impl SvgWriter {
             doc.width, doc.height
         );
 
-        if self.shorthands {
-            self.write_grouped(&mut out, &doc.shapes);
-        } else {
-            for shape in &doc.shapes {
-                self.write_path(&mut out, shape, true);
-            }
-        }
+        self.write_shapes(&mut out, &doc.shapes);
 
         out.push_str("</svg>\n");
         out
     }
 
-    /// Emit shapes, grouping maximal runs of consecutive same-fill shapes into
-    /// a single `<g fill>` (preserving paint order).
-    fn write_grouped(&self, out: &mut String, shapes: &[Shape]) {
+    /// Emit shapes, grouping maximal runs of consecutive same-style shapes into
+    /// a single `<g>` (preserving paint order). Fills group only with
+    /// [`shorthands`](Self::shorthands) on; strokes always do.
+    fn write_shapes(&self, out: &mut String, shapes: &[Shape]) {
         let mut i = 0;
         while i < shapes.len() {
-            let fill = shape_fill(&shapes[i]);
+            let style = shape_style(&shapes[i]);
             let mut j = i + 1;
-            while j < shapes.len() && shape_fill(&shapes[j]) == fill {
-                j += 1;
+            if self.shorthands || shapes[i].stroke.is_some() {
+                while j < shapes.len() && shape_style(&shapes[j]) == style {
+                    j += 1;
+                }
             }
             let run = &shapes[i..j];
             if run.len() > 1 {
-                let _ = writeln!(out, "<g fill=\"{}\">", fill);
+                let _ = writeln!(out, "<g {}>", style);
                 for shape in run {
-                    self.write_path(out, shape, false);
+                    self.write_path(out, shape, None);
                 }
                 out.push_str("</g>\n");
             } else {
-                self.write_path(out, &run[0], true);
+                self.write_path(out, &run[0], Some(&style));
             }
             i = j;
         }
     }
 
-    fn write_path(&self, out: &mut String, shape: &Shape, with_fill: bool) {
+    fn write_path(&self, out: &mut String, shape: &Shape, style: Option<&str>) {
         let d = self.encode_path(shape);
         if d.is_empty() {
             return;
         }
-        if with_fill {
-            let _ = writeln!(
-                out,
-                "<path d=\"{}\" fill=\"{}\"/>",
-                d,
-                shape_fill(shape)
-            );
-        } else {
-            let _ = writeln!(out, "<path d=\"{}\"/>", d);
+        let _ = write!(out, "<path d=\"{}\"", d);
+        if let Some(style) = style {
+            let _ = write!(out, " {}", style);
         }
+        if let Some(width) = shape.stroke {
+            let _ = write!(out, " stroke-width=\"{}\"", fmt_num(width, Some(2)));
+        }
+        out.push_str("/>\n");
     }
 
     fn encode_path(&self, shape: &Shape) -> String {
@@ -118,9 +114,15 @@ impl SvgWriter {
     }
 }
 
-fn shape_fill(shape: &Shape) -> String {
-    match shape.paint {
-        Paint::Solid(c) => c.to_hex_string(),
+/// The attributes shapes of one group share; a stroke's width is its own.
+fn shape_style(shape: &Shape) -> String {
+    let Paint::Solid(c) = shape.paint;
+    let color = c.to_hex_string();
+    match shape.stroke {
+        None => format!("fill=\"{color}\""),
+        Some(_) => format!(
+            "fill=\"none\" stroke=\"{color}\" stroke-linecap=\"round\" stroke-linejoin=\"round\""
+        ),
     }
 }
 
@@ -403,6 +405,7 @@ mod tests {
         Shape {
             paint: Paint::Solid(Color::new(255, 0, 0)),
             path: MultiPath { subpaths: vec![sub] },
+            stroke: None,
         }
     }
 
@@ -464,6 +467,7 @@ mod tests {
             path: MultiPath {
                 subpaths: vec![outer, hole],
             },
+            stroke: None,
         }
     }
 
