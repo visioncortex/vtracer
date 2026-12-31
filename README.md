@@ -35,7 +35,16 @@ Comparing to Adobe Illustrator's Image Trace, VTracer's output is much more comp
 
 VTracer is originally designed for processing high resolution scans of historic blueprints up to gigapixels. At the same time, VTracer can also handle low resolution pixel art, simulating `image-rendering: pixelated` for retro game artworks.
 
-Technical descriptions of the [tracing algorithm](https://www.visioncortex.org/vtracer-docs) and [clustering algorithm](https://www.visioncortex.org/impression-docs).
+## How VTracer Works
+
+VTracer turns pixels into shapes in stages. [How vector tracing works](https://vtracer.app/kb/how-vector-tracing-works) gives the overview, and each stage has its own article:
+
+1. [Color clustering](https://vtracer.app/kb/color-clustering): group pixels into regions
+2. [Stacked vs cutout](https://vtracer.app/kb/stacked-vs-cutout): layer the shapes, or tile them side by side
+3. [Curve fitting](https://vtracer.app/kb/curve-fitting): turn pixel edges into smooth curves
+4. [Color fitting](https://vtracer.app/kb/color-fitting): reduce the colors, or match them to a palette
+
+For more depth, see the original write-ups of the [tracing](https://www.visioncortex.org/vtracer-docs) and [clustering](https://www.visioncortex.org/impression-docs) algorithms.
 
 ## [Desktop App](https://vtracer.app/)
 
