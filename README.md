@@ -127,6 +127,11 @@ accepted but hidden from `--help`: their defaults (60 / 4 / 45) serve
 virtually every conversion, and `--simplify` is the knob that actually moves
 output size and smoothness.
 
+### New in 1.1
+
+- **`--mode lineart`**: traces black-and-white drawings into strokes instead of
+  filled outlines.
+
 ### New in 1.0
 
 - **Positional arguments**: `vtracer in.png out.svg`.
