@@ -2,6 +2,17 @@
 
 All notable changes to the VTracer desktop app will be documented in this file.
 
+## 1.1.0 - Build 329 - 2026-12-31
+
+### Changed (Gen AI)
+
+* OpenAI Codex rounds keep their transparent background through to the trace, so a white subject no longer loses parts of itself to the background. Needs engine 2.1.1 or later.
+
+### Fixed (Gen AI)
+
+* A finished round could show up very small in the corner of the canvas. Re-trace an affected round to correct it.
+* A transparent image used as a reference no longer gets a black background.
+
 ## 1.1.0 - Build 324 - 2026-12-25
 
 ### Added
