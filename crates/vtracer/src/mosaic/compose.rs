@@ -84,9 +84,10 @@ fn build_path(face: &Face, fitted: &[FittedSegment], _graph: &BoundaryGraph) -> 
 }
 
 fn emit_contour(contour: &Contour, fitted: &[FittedSegment], sub: &mut SubPath) {
-    for (i, sref) in contour.0.iter().enumerate() {
+    for sref in &contour.0 {
         let geom = &fitted[sref.seg as usize].geom;
-        emit_segment(geom, sref.forward, i == 0, sub);
+        let first = sub.is_empty();
+        emit_segment(geom, sref.forward, first, sub);
     }
 }
 
